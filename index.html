@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Math Speed Test</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="header">
+        <div class="box">
+            <p>Score</p>
+            <h2 id="score">0</h2>
+        </div>
+
+        <div class="box">
+            <p>High Score</p>
+            <h2 id="highScore">0</h2>
+        </div>
+    </div>
+
+    <div class="timer" id="timer">00:30</div>
+
+    <div class="game-area">
+        <div class="focus-toggle">
+            <span>Focus</span>
+            <label class="switch">
+                <input type="checkbox" id="focusMode">
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <h1 id="question">0 − 0 =</h1>
+        <input type="number" id="answer" placeholder="..." />
+    </div>
+
+    <!-- Custom modal -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <h2>Time's Up!</h2>
+            <p>Your Score: <span id="finalScore"></span></p>
+            <button id="restartBtn">Restart</button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
